@@ -1,0 +1,1 @@
+Expression Parser (exp-p) is a powerful tool for parsing and evaluating mathematical and logical expressions. It provides a flexible and extensible solution for integrating expression parsing capabilities into your projects
